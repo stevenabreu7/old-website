@@ -13,7 +13,7 @@ You can find our code on [GitHub](https://github.com/kmheckel/q-s5) and our pape
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/qs5.png" title="Q-S5 @ ICML 2024 (NGSM workshop)" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid path="assets/img/qs5.png" title="Q-S5 @ ICML 2024 (NGSM workshop)" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
