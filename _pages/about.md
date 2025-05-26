@@ -20,26 +20,26 @@ social: true # includes social icons at the bottom of the page
 # show_email: false  # SA: show or hide email icon
 ---
 
-I am a PhD student at the AI department of the University of Groningen, working in the [MINDS](https://www.ai.rug.nl/minds/) group under the supervision of [Prof. Herbert Jaeger](https://scholar.google.com/citations?hl=en&user=0uztVbMAAAAJ&view_op=list_works) and co-supervision of [Prof. Elisabetta Chicca](https://www.rug.nl/research/zernike/bio-inspired-circuits-and-systems/chicca-group/?lang=en). I am part of the [CogniGron](https://www.rug.nl/research/fse/cognitive-systems-and-materials/?lang=en) research center for cognitive computing and funded by the European project [Post-Digital](http://postdigital.astonphotonics.uk).
-I'm currently on leave from my PhD position in Groningen to do research internships at Google and Intel.
+I am a PhD student at the AI department of the University of Groningen, working in the [MINDS](https://www.ai.rug.nl/minds/) group of [Prof. Herbert Jaeger](https://scholar.google.com/citations?hl=en&user=0uztVbMAAAAJ&view_op=list_works). I am affiliated with [CogniGron](https://www.rug.nl/research/fse/cognitive-systems-and-materials/?lang=en) and partially funded by [Post-Digital](http://postdigital.astonphotonics.uk).
+During my PhD, I was a visiting researcher at ETH Zurich and University of Gent and a research intern at Google and Intel Labs.
 
-In research I keep a dual focus on **advancing machine learning** while delving into **novel compute paradigms and hardware for AI**, especially those taking inspiration from the brain. I enjoy cross-disciplinary research between AI, computer science, neuroscience, physics, and cognitive science.
+In research I keep a dual focus on advancing machine learning while exploring new compute paradigms and hardware for AI, especially those taking inspiration from the brain. I enjoy cross-disciplinary research between AI, computer science, mathematics, neuroscience, physics, and cognitive science.
 
 <!-- TODO:
 - mention theoretical, mathematical, dynamical systems perspective -->
 
 <!-- efficient AI -->
 
-Within ML, I work on **efficient machine learning** (enabling AI on low-power hardware) and I am interested in continual learning (e.g. using brain-inspired neuromodulation or plasticity rules), meta-learning, and neurosymbolic programming.
+Within ML, I am interested in efficiency (e.g., model compression, low-power hardware), continual learning (e.g. using brain-inspired neuromodulation or plasticity rules), meta-learning and automated machine learning, among other things.
 
 <!-- automated machine learning (AutoML), self-supervised learning, real-time ML, representation learning, dynamical systems for ML -->
 
-To make progress towards well-aligned and interpretable AI, I work on **mechanistic interpretability** and reverse-engineering of ML models.
+To make progress towards well-aligned and interpretable AI, I work on representation engineering and mechanistic interpretability of large language models.
 
 <!-- hardware-aware AI (-> more exotic stuff like photonic / analog neuromorphic) -->
 
-For my PhD I work on **physical and brain-inspired computing**, where I aim to develop theories that align computation with physics, in order to make better use of neuromorphic chips, photonic devices, and other physical computing systems.
-I aim to develop **computational abstractions in physical substrates** (e.g. through the neuromorphic intermediate representation, [NIR](https://github.com/neuromorphs/NIR)), new **hardware-compatible efficient learning algorithms**, and principled ways of **_programming_ novel AI hardware** (confronting challenges like device mismatch and limited observability).
+I also work on physical and brain-inspired computing, developing theories that align computation with physics, in order to make better use of neuromorphic chips, photonic devices, and other physical computing systems.
+I aim to develop computational abstractions in physical substrates (e.g. through the neuromorphic intermediate representation, [NIR](https://github.com/neuromorphs/NIR)), new hardware-compatible efficient learning algorithms, and principled ways of _programming_ novel AI hardware.
 
 <!-- - neurosymbolic programming for neuromorphic hardware: merging machine learning with "classical" programming. -->
 
