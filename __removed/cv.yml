@@ -1,0 +1,50 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Steven Abreu
+    - name: Date of Birth
+      value: July 24th
+    - name: Languages
+      value: English, German, Spanish
+
+- title: Education
+  type: time_table
+  contents:
+    - title: PhD
+      institution: University of Groningen, Netherlands
+      year: 2021-2024
+    - title: Computer Science, BSc
+      institution: Jacobs University Bremen, Germany
+      year: 2019
+    - title: Semester abroad
+      institution: Carnegie Mellon University, USA
+      year: 2018
+    - title: Physics, BSc (incomplete)
+      institution: Karlsruhe Institute of Technology, Germany
+      year: 2016
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Visiting researcher
+      institution: University of Ghent, Belgium
+      year: 2021
+    - title: Visiting researcher
+      institution: Institute of Neuroinformatics (ETHZ), Switzerland
+      year: 2021
+    - title: Machine learning engineering intern
+      institution: Bloomberg LP
+      year: 2018-2020 <br/> (summer)
+      # description:
+      #   - Description 1.
+      #   - title: Description 3.
+      #     contents:
+      #       - Sub-description 1.
+
+- title: Honors and Awards
+  type: time_table
+  contents:
+    - year: 2019
+      items: 
+        - Best thesis award (Jacobs University Bremen)
