@@ -1,0 +1,41 @@
+- main [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Steve Abreu
+      - generic "Social links" [ref=e7]:
+        - link "Scholar" [ref=e8] [cursor=pointer]:
+          - /url: https://scholar.google.com/citations?user=CqbIOvMAAAAJ
+          - img [ref=e10]
+          - text: Scholar
+        - link "GitHub" [ref=e12] [cursor=pointer]:
+          - /url: https://github.com/stevenabreu7
+          - img [ref=e14]
+          - text: GitHub
+        - link "LinkedIn" [ref=e16] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/stevenabreu7/
+          - img [ref=e18]
+          - text: LinkedIn
+        - link "X" [ref=e20] [cursor=pointer]:
+          - /url: https://x.com/steveabreu7
+          - img [ref=e22]
+          - text: X
+      - generic [ref=e24]:
+        - paragraph [ref=e25]:
+          - text: I am a PhD student at the AI department of the University of Groningen, working in the
+          - link "MINDS" [ref=e26] [cursor=pointer]:
+            - /url: https://www.ai.rug.nl/minds/
+          - text: group of
+          - link "Prof. Herbert Jaeger" [ref=e27] [cursor=pointer]:
+            - /url: https://scholar.google.com/citations?hl=en&user=0uztVbMAAAAJ&view_op=list_works
+          - text: . I am affiliated with
+          - link "CogniGron" [ref=e28] [cursor=pointer]:
+            - /url: https://www.rug.nl/research/fse/cognitive-systems-and-materials/?lang=en
+          - text: and partially funded by
+          - link "Post-Digital" [ref=e29] [cursor=pointer]:
+            - /url: http://postdigital.astonphotonics.uk
+          - text: . During my PhD, I was a visiting researcher at ETH Zurich and University of Gent and a research intern at Google and Intel Labs.
+        - paragraph [ref=e30]: In research I keep a dual focus on advancing machine learning while exploring new compute paradigms and hardware for AI, especially those taking inspiration from the brain. I enjoy cross-disciplinary research between AI, computer science, mathematics, neuroscience, physics, and cognitive science.
+        - paragraph [ref=e31]: Within ML, I am interested in efficiency, continual learning, meta-learning and automated machine learning, among other things. To make progress towards well-aligned and interpretable AI, I work on representation engineering and mechanistic interpretability of large language models.
+        - paragraph [ref=e32]: I also work on physical and brain-inspired computing, developing theories that align computation with physics, in order to make better use of neuromorphic chips, photonic devices, and other physical computing systems.
+        - paragraph [ref=e33]: I am also a hobby photographer, an enthusiastic coffee brewer, an avid motorcyclist, and I like to read, travel, and go to music and art events.
+    - img "Portrait of Steve Abreu" [ref=e35]
