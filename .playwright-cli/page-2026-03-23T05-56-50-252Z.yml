@@ -1,0 +1,28 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - navigation "Primary" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - link "About" [ref=e6] [cursor=pointer]:
+        - /url: /about
+      - link "Research" [ref=e7] [cursor=pointer]:
+        - /url: /research
+      - link "Projects" [ref=e8] [cursor=pointer]:
+        - /url: /projects
+      - link "Photos" [ref=e9] [cursor=pointer]:
+        - /url: /photos
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - paragraph [ref=e12]: Steve Abreu
+      - paragraph [ref=e14]: I work on machine learning and AI systems, and I like building tools that make research and software work feel clearer and more direct.
+    - generic [ref=e16]:
+      - paragraph [ref=e17]:
+        - strong [ref=e18]: Work.
+        - text: I work on machine learning and AI systems, with a particular interest in making them more useful and easier to work with in practice. Right now that mostly means coding agents, automated research workflows, and tools that help people build software more effectively.
+      - paragraph [ref=e19]:
+        - strong [ref=e20]: Background.
+        - text: Before this, I did my PhD at the University of Groningen in the MINDS group, where I worked across machine learning, neuromorphic computing, and interpretability. During that time I was also a visiting researcher at ETH Zurich and Ghent, and a research intern at Google and Intel Labs.
+      - paragraph [ref=e21]:
+        - strong [ref=e22]: Interests.
+        - text: A lot of my research has focused on efficient ML, representation engineering for language models, and physical or brain-inspired computing systems. Outside work, I like photography, coffee, motorcycles, reading, travel, and music.
+  - contentinfo [ref=e23]

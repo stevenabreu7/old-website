@@ -1,0 +1,71 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - navigation "Primary" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - link "About" [ref=e6] [cursor=pointer]:
+        - /url: /about
+      - link "Research" [ref=e7] [cursor=pointer]:
+        - /url: /research
+      - link "Projects" [ref=e8] [cursor=pointer]:
+        - /url: /projects
+      - link "Photos" [ref=e9] [cursor=pointer]:
+        - /url: /photos
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: Steve Abreu
+        - paragraph [ref=e14]: I work on machine learning and AI systems, with interests spanning coding agents, automated research workflows, efficient models, and non-standard hardware.
+        - generic "Social links" [ref=e15]:
+          - link "Scholar" [ref=e16] [cursor=pointer]:
+            - /url: https://scholar.google.com/citations?user=CqbIOvMAAAAJ
+            - img [ref=e18]
+            - text: Scholar
+          - link "GitHub" [ref=e20] [cursor=pointer]:
+            - /url: https://github.com/stevenabreu7
+            - img [ref=e22]
+            - text: GitHub
+          - link "LinkedIn" [ref=e24] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/stevenabreu7/
+            - img [ref=e26]
+            - text: LinkedIn
+          - link "X" [ref=e28] [cursor=pointer]:
+            - /url: https://x.com/steveabreu7
+            - img [ref=e30]
+            - text: X
+      - img "Portrait of Steve Abreu" [ref=e32]
+    - generic [ref=e34]:
+      - paragraph [ref=e35]: These days I'm focused on self-improving AI agents, automated research systems, and practical coding tools at MakerMaker.AI.
+      - paragraph [ref=e36]: Before that I did my PhD at the University of Groningen, with time at ETH Zurich, Ghent, Google, and Intel Labs.
+      - paragraph [ref=e37]: A lot of my research has been around efficient ML, neuromorphic computing, and interpretability.
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - heading "Selected work." [level=2] [ref=e41]
+        - paragraph [ref=e42]: Full research page next.
+      - generic [ref=e43]:
+        - link "NeurIPS MINT 2024 Conceptor Steering for Large Language Models" [ref=e44] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e45]: NeurIPS MINT 2024
+          - generic [ref=e46]: Conceptor Steering for Large Language Models
+        - 'link "ICML NGSM 2024 Q-S5: Towards Quantized State Space Models" [ref=e47] [cursor=pointer]':
+          - /url: "#"
+          - generic [ref=e48]: ICML NGSM 2024
+          - generic [ref=e49]: "Q-S5: Towards Quantized State Space Models"
+        - 'link "Nature Communications 2024 NIR: A Common Neural Intermediate Representation for Neuromorphic Hardware" [ref=e50] [cursor=pointer]':
+          - /url: "#"
+          - generic [ref=e51]: Nature Communications 2024
+          - generic [ref=e52]: "NIR: A Common Neural Intermediate Representation for Neuromorphic Hardware"
+  - contentinfo [ref=e53]
+  - generic [ref=e56]:
+    - button "Menu" [ref=e57]:
+      - img [ref=e59]
+      - generic: Menu
+    - button "Inspect" [ref=e63]:
+      - img [ref=e65]
+      - generic: Inspect
+    - button "Audit" [ref=e67]:
+      - img [ref=e69]
+      - generic: Audit
+    - button "Settings" [ref=e72]:
+      - img [ref=e74]
+      - generic: Settings

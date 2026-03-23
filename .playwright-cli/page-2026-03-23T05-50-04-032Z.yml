@@ -1,0 +1,134 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - navigation "Primary" [ref=e4]:
+      - link "Home" [ref=e5] [cursor=pointer]:
+        - /url: /
+      - link "About" [ref=e6] [cursor=pointer]:
+        - /url: /about
+      - link "Research" [ref=e7] [cursor=pointer]:
+        - /url: /research
+      - link "Projects" [ref=e8] [cursor=pointer]:
+        - /url: /projects
+      - link "Photos" [ref=e9] [cursor=pointer]:
+        - /url: /photos
+  - main [ref=e10]:
+    - generic [ref=e11]:
+      - paragraph [ref=e12]: Research
+      - paragraph [ref=e14]: Most of my work has been around efficient machine learning, neuromorphic computing, and interpretability, with an increasing focus on practical AI systems and tools.
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: "2024"
+        - generic [ref=e19]:
+          - article [ref=e20]:
+            - 'heading "Steering Large Language Models using Conceptors: Improving Addition-Based Activation Engineering" [level=2] [ref=e21]'
+            - paragraph [ref=e22]:
+              - text: Joris Postmus and
+              - strong [ref=e23]: Steven Abreu
+            - paragraph [ref=e24]: NeurIPS 2024 MINT Workshop
+            - generic [ref=e25]:
+              - link "Paper" [ref=e26] [cursor=pointer]:
+                - /url: https://arxiv.org/pdf/2410.16314
+              - link "Code" [ref=e27] [cursor=pointer]:
+                - /url: https://github.com/jorispos/conceptorsteering
+          - article [ref=e28]:
+            - 'heading "Q-S5: Towards Quantized State Space Models" [level=2] [ref=e29]'
+            - paragraph [ref=e30]:
+              - strong [ref=e31]: Steven Abreu
+              - text: ", Jens E. Pedersen, Kade M. Heckel, Alessandro Pierro"
+            - paragraph [ref=e32]: ICML 2024 NGSM Workshop
+            - generic [ref=e33]:
+              - link "Paper" [ref=e34] [cursor=pointer]:
+                - /url: https://arxiv.org/pdf/2406.09477
+              - link "Code" [ref=e35] [cursor=pointer]:
+                - /url: https://github.com/stevenabreu7/Q-S5
+          - article [ref=e36]:
+            - 'heading "Mamba-PTQ: Outlier Channels in Recurrent Large Language Models" [level=2] [ref=e37]'
+            - paragraph [ref=e38]:
+              - text: Alessandro Pierro,
+              - strong [ref=e39]: Steven Abreu
+            - paragraph [ref=e40]: ICML 2024 ES-FOMO-II Workshop
+            - link "Paper" [ref=e42] [cursor=pointer]:
+              - /url: https://arxiv.org/pdf/2407.12397
+          - article [ref=e43]:
+            - 'heading "Neuromorphic Intermediate Representation: A Unified Instruction Set for Interoperable Brain-Inspired Computing" [level=2] [ref=e44]'
+            - paragraph [ref=e45]:
+              - text: Jens E. Pedersen,
+              - strong [ref=e46]: Steven Abreu
+              - text: ", Matthias Jobst, Gregor Lenz, Vittorio Fra, Felix C. Bauer, Dylan R. Muir, Peng Zhou, Bernhard Vogginger, Kade Heckel, Gianvito Urgese, Sadasivan Shankar, Terrence C. Stewart, Jason K. Eshraghian, Sadique Sheik"
+            - paragraph [ref=e47]: Nature Communications
+            - generic [ref=e48]:
+              - link "Paper" [ref=e49] [cursor=pointer]:
+                - /url: https://arxiv.org/pdf/2311.14641
+              - link "Code" [ref=e50] [cursor=pointer]:
+                - /url: https://github.com/neuromorphs/nir
+          - article [ref=e51]:
+            - 'heading "PARSE-Ego4D: Personal Action Recommendation Suggestions for Egocentric Videos" [level=2] [ref=e52]'
+            - paragraph [ref=e53]:
+              - strong [ref=e54]: Steven Abreu
+              - text: ", Tiffany D. Do, Karan Ahuja, Eric J. Gonzalez, Lee Payne, Daniel McDuff, Mar Gonzalez-Franco"
+            - paragraph [ref=e55]: Under review
+            - generic [ref=e56]:
+              - link "Paper" [ref=e57] [cursor=pointer]:
+                - /url: https://arxiv.org/pdf/2407.09503
+              - link "Project" [ref=e58] [cursor=pointer]:
+                - /url: https://parse-ego4d.github.io/
+              - link "Code" [ref=e59] [cursor=pointer]:
+                - /url: https://github.com/parse-ego4d/parse-ego4d.github.io
+          - article [ref=e60]:
+            - heading "A photonics perspective on computing with physical substrates" [level=2] [ref=e61]
+            - paragraph [ref=e62]:
+              - strong [ref=e63]: S. Abreu
+              - text: ", I. Boikov, M. Goldmann, T. Jonuzi, A. Lupo, S. Masaad, L. Nguyen, E. Picco, G. Pourcel, A. Skalli, L. Talandier, B. Vettelschoss, E.A. Vlieg, A. Argyris, P. Bienstman, D. Brunner, J. Dambre, L. Daudet, J.D. Domenech, I. Fischer, F. Horst, S. Massar, C.R. Mirasso, B.J. Offrein, A. Rossi, M.C. Soriano, S. Sygletos, S.K. Turitsyn"
+            - paragraph [ref=e64]: Reviews in Physics
+          - article [ref=e65]:
+            - 'heading "Neuromorphic Programming: Emerging Directions for Brain-Inspired Hardware" [level=2] [ref=e66]'
+            - paragraph [ref=e67]:
+              - strong [ref=e68]: Steven Abreu
+              - text: ", Jens E. Pedersen"
+            - paragraph [ref=e69]: International Conference on Neuromorphic Systems
+            - link "Paper" [ref=e71] [cursor=pointer]:
+              - /url: https://stevenabreu.com/assets/pdf/AbreuPedersen2024.pdf
+      - generic [ref=e72]:
+        - generic [ref=e73]: "2023"
+        - article [ref=e75]:
+          - heading "Flow Cytometry With Event-Based Vision and Spiking Neuromorphic Hardware" [level=2] [ref=e76]
+          - paragraph [ref=e77]:
+            - strong [ref=e78]: Steven Abreu
+            - text: ", Muhammed Gouda, Alessio Lugnan, Peter Bienstman"
+          - paragraph [ref=e79]: CVPR Workshops
+          - link "Paper" [ref=e81] [cursor=pointer]:
+            - /url: https://openaccess.thecvf.com/content/CVPR2023W/EventVision/papers/Abreu_Flow_Cytometry_With_Event-Based_Vision_and_Spiking_Neuromorphic_Hardware_CVPRW_2023_paper.pdf
+      - generic [ref=e82]:
+        - generic [ref=e83]: "2022"
+        - article [ref=e85]:
+          - 'heading "Hands-on reservoir computing: a tutorial for practical implementation" [level=2] [ref=e86]'
+          - paragraph [ref=e87]:
+            - text: Matteo Cucchi,
+            - strong [ref=e88]: Steven Abreu
+            - text: ", Giuseppe Ciccone, Daniel Brunner, Hans Kleemann"
+          - paragraph [ref=e89]: Neuromorphic Computing and Engineering
+          - link "Paper" [ref=e91] [cursor=pointer]:
+            - /url: https://iopscience.iop.org/article/10.1088/2634-4386/ac7db7/pdf
+      - generic [ref=e92]:
+        - generic [ref=e93]: "2019"
+        - article [ref=e95]:
+          - heading "Automated architecture design for deep neural networks" [level=2] [ref=e96]
+          - paragraph [ref=e97]:
+            - strong [ref=e98]: Steven Abreu
+          - paragraph [ref=e99]: ArXiv
+          - link "Paper" [ref=e101] [cursor=pointer]:
+            - /url: https://arxiv.org/pdf/1908.10714.pdf
+  - contentinfo [ref=e102]
+  - generic [ref=e105]:
+    - button "Menu" [ref=e106]:
+      - img [ref=e108]
+      - generic: Menu
+    - button "Inspect" [ref=e112]:
+      - img [ref=e114]
+      - generic: Inspect
+    - button "Audit" [ref=e116]:
+      - img [ref=e118]
+      - generic: Audit
+    - button "Settings" [ref=e121]:
+      - img [ref=e123]
+      - generic: Settings

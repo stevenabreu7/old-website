@@ -1,0 +1,17 @@
+---
+const links = [
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/research", label: "Research" },
+  { href: "/projects", label: "Projects" },
+  { href: "/photos", label: "Photos" }
+];
+---
+
+<header class="site-header">
+  <nav class="wrap nav nav-shell" aria-label="Primary">
+    {links.map((link) => (
+      <a href={link.href}>{link.label}</a>
+    ))}
+  </nav>
+</header>

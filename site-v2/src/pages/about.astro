@@ -1,0 +1,43 @@
+---
+import Base from "../layouts/Base.astro";
+
+const sections = [
+  {
+    title: "Work",
+    text:
+      "I work on machine learning and AI systems, with a particular interest in making them more useful and easier to work with in practice. Right now that mostly means coding agents, automated research workflows, and tools that help people build software more effectively."
+  },
+  {
+    title: "Background",
+    text:
+      "Before this, I did my PhD at the University of Groningen in the MINDS group, where I worked across machine learning, neuromorphic computing, and interpretability. During that time I was also a visiting researcher at ETH Zurich and Ghent, and a research intern at Google and Intel Labs."
+  },
+  {
+    title: "Interests",
+    text:
+      "A lot of my research has focused on efficient ML, representation engineering for language models, and physical or brain-inspired computing systems. Outside work, I like photography, coffee, motorcycles, reading, travel, and music."
+  }
+];
+---
+
+<Base title="About | Steve Abreu" description="About Steve Abreu.">
+  <section class="page-intro wrap">
+    <p class="nameplate">Steve Abreu</p>
+    <div class="page-copy">
+      <p>
+        I work on machine learning and AI systems, and I like building tools
+        that make research and software work feel clearer and more direct.
+      </p>
+    </div>
+  </section>
+
+  <section class="content-section wrap">
+    <div class="about-flow">
+      {sections.map((section) => (
+        <p class="about-paragraph">
+          <strong>{section.title}.</strong>{" "}{section.text}
+        </p>
+      ))}
+    </div>
+  </section>
+</Base>

@@ -11,3 +11,6 @@ assets/libs/
 node_modules/
 vendor
 .idea
+output/playwright/*.png
+.playwright-cli/*.yml
+.playwright-cli/*.png
