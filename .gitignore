@@ -9,5 +9,9 @@ _site
 Gemfile.lock
 assets/libs/
 node_modules/
+dist/
+.astro/
+.playwright-cli/
+output/playwright/
 vendor
 .idea
